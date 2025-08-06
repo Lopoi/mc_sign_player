@@ -1,0 +1,7 @@
+{
+    "pack": {
+      "pack_format": 83,
+      "description": "Plays Video on Signs",
+      "supported_formats": [83,99]
+    }
+  }
